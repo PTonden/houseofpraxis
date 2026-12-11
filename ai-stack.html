@@ -60,44 +60,71 @@
   <p class="backlink"><a href="./">&larr; Paul Tonden</a></p>
   <div class="kicker">Operating Notes</div>
   <h1>How I run my work with AI agents.</h1>
-  <p class="dek">Two standing agents. Two scheduled runs a week. Nothing publishes without me.</p>
-  <p class="stamp">Last revised August 2026</p>
+  <p class="dek">One chief of staff, one conversation, and still nothing goes out without me.</p>
+  <p class="stamp">Last revised December 2026</p>
 
   <hr>
 
   <h2>The short answer</h2>
-  <p>I run two scheduled AI agents that do defined jobs on a defined cadence and hand me drafts. They do not act on my behalf. They do not send mail, publish posts, or contact anyone. They read, filter, draft, and stop.</p>
-  <p>The interesting part of this system is not what it does. It is what I took out of it, twice. Sixteen agents became four in July. In August I decided four was still two too many.</p>
+  <p>I now work with one AI chief of staff instead of a set of scheduled agents. I talk to it in a single running conversation, the way I would text a colleague I trust. When something needs real work, like research, a draft, or a page like this one, it takes that work aside, does it, and comes back with the result and what it needs from me. Each morning I get one brief. Through the day it checks in only when something needs me.</p>
+  <p>It reads more than any of my earlier agents did: my calendars, my mail, my files. It still does not send, publish, pay, or speak for me. It drafts, and I decide. That line has not moved since the first version of this page.</p>
 
   <div class="principle">
-    <div class="lab">The operating principle</div>
-    <p>An agent earns its slot by removing a decision I would otherwise have to make, or a search I would otherwise have to run. If it only produces output I never act on, it is not automation. It is noise with a schedule attached.</p>
+    <div class="lab">What changed</div>
+    <p>In August I thought the answer was fewer agents on tighter schedules. The better answer was fewer places to look. One conversation that carries context forward beats two desks I have to remember to open.</p>
   </div>
 
   <hr>
 
-  <h2>The two agents</h2>
-  <p style="margin-bottom:22px">One looks forward. One looks back. That turned out to be the whole job.</p>
+  <h2>How the work is shaped now</h2>
+  <p style="margin-bottom:22px">Four parts, and only one of them is a schedule.</p>
 
   <div class="agent">
     <div class="n">01</div>
     <div>
-      <h3>Monday Desk</h3>
-      <div class="when">Mondays, 8:00 ET</div>
-      <p>Names and numbers for the week ahead. Who to contact, what to say to them, and what is at risk if I do not. It reads my task file, both calendars, and my mail, and it is required to end with three specific calls to make that day.</p>
-      <p class="out">Output: one email that ends in three phone calls. If it cannot name three, it says so rather than padding the list.</p>
+      <h3>The conversation</h3>
+      <div class="when">Whenever I write</div>
+      <p>Questions, asks, half-formed ideas. Short answers come back right away. Anything longer becomes a task, so the conversation stays light.</p>
+      <div class="out">Output: an answer, or a task started</div>
     </div>
   </div>
 
   <div class="agent">
     <div class="n">02</div>
     <div>
-      <h3>Friday Desk</h3>
-      <div class="when">Fridays, 4:00 ET</div>
-      <p>An honest close on the week. What actually moved, what stalled, and whether it stalled on me or on someone else, because those are different problems. Then a kill list. The kill list is the point: it is instructed to recommend closing things I like, and to tell me when something marked open is already finished.</p>
-      <p class="out">Output: a short written close, plus direct edits to the task file so the next week starts from something true.</p>
+      <h3>Tasks</h3>
+      <div class="when">One per piece of work</div>
+      <p>Each task carries its own notes, so the work survives a pause of hours or weeks. It reports back once, with the result and the one decision that is mine.</p>
+      <div class="out">Output: a draft, a finding, or a question</div>
     </div>
   </div>
+
+  <div class="agent">
+    <div class="n">03</div>
+    <div>
+      <h3>The morning brief</h3>
+      <div class="when">Daily, when my day starts</div>
+      <p>The one thing I read every day: what is on the calendar, what is waiting on me, and what changed overnight. It replaced both of August's desks.</p>
+      <div class="out">Output: one screen</div>
+    </div>
+  </div>
+
+  <div class="agent">
+    <div class="n">04</div>
+    <div>
+      <h3>Check-ins</h3>
+      <div class="when">Through the day, only when needed</div>
+      <p>A short note when something needs me before the next brief. Silence is the normal state, and that is the point.</p>
+      <div class="out">Output: a line, or nothing</div>
+    </div>
+  </div>
+
+  <p style="margin-top:26px">At my university job I use the tools the institution provides, and I keep that work separate from everything else. The same rules apply there: drafts, a human in the loop, and nothing that changes a course or reaches a student without me.</p>
+
+  <hr>
+
+  <h2>How I got here</h2>
+  <p>The rest of this page is the history, kept because the lessons still hold. I built sixteen scheduled agents, cut them to four, then to two. Each cut taught me something the next setup was built on.</p>
 
   <hr>
 
@@ -117,7 +144,7 @@
 
   <div class="numbers">
     <div><span class="num">37</span><p>Scheduled runs per week at peak, across 13 recurring agents</p></div>
-    <div><span class="num">2</span><p>Scheduled runs per week now, across 2 agents</p></div>
+    <div><span class="num">2</span><p>Scheduled runs per week by August, across 2 agents</p></div>
     <div><span class="num">95%</span><p>Reduction in scheduled compute, with no loss of anything I was acting on</p></div>
   </div>
 
@@ -167,7 +194,8 @@
 
   <h2>The design rules I hold these to</h2>
   <ul>
-    <li><strong>Draft, never send.</strong> Every agent hands me work. None of them speaks to another human as me.</li>
+    <li><strong>Draft, never send.</strong> Everything comes to me as a draft. Nothing speaks to another human as me.</li>
+    <li><strong>One front door.</strong> If I have to remember where to look, I will stop looking. Everything comes back to one conversation.</li>
     <li><strong>Bounded scope.</strong> Each prompt states explicitly what the agent must not do, because the failure mode of a capable agent is not doing too little.</li>
     <li><strong>Cheap when idle.</strong> An agent that finds nothing should cost almost nothing to report that. Conditional work beats unconditional work.</li>
     <li><strong>Hard caps on output.</strong> Three calls, one screen. A cap forces the agent to rank rather than accumulate.</li>
@@ -177,7 +205,7 @@
 
   <div class="principle">
     <div class="lab">What this actually demonstrates</div>
-    <p>Anyone can stand up sixteen agents. The discipline that matters, and the one most organizations skip, is measuring what came back and being willing to turn off the things that did not earn their place, including the ones you were proud of building. I have now done that twice, and the second cut went deeper than the first. Adoption is not the hard part. Restraint is.</p>
+    <p>Anyone can stand up sixteen agents. The discipline that matters, and the one most organizations skip, is measuring what came back and being willing to turn off the things that did not earn their place, including the ones you were proud of building. I have done that more than once, and each cut went deeper than the last. Adoption is not the hard part. Restraint is.</p>
   </div>
 
   <hr>
